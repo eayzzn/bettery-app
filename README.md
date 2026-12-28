@@ -37,7 +37,22 @@ Everything Bettery measures stays on your Mac. The only thing it loads from the 
 
 ## Uninstall
 
-Quit Bettery and move it to the Trash. To remove the rest, delete the folder `~/Library/Application Support/Bettery`. If you allowed Bettery to switch the energy mode without a password, remove that permission in Terminal:
+First put back what Bettery changed in macOS. Open Bettery's settings:
+
+- **General:** turn off Open at Login.
+- **Menu Bar:** turn off Hide Apple’s Battery Icon if you want Apple's icon back.
+- **Charging:** set the charge limit you want to keep. macOS keeps the last one, and the last energy mode too. You can change both later in System Settings → Battery.
+
+Then quit Bettery and move it to the Trash.
+
+To delete your settings and your history as well, open Finder, choose Go → Go to Folder and move these to the Trash. Some may not be there.
+
+- `~/Library/Application Support/Bettery`
+- `~/Library/Preferences/ey.Bettery.plist`
+- `~/Library/Caches/ey.Bettery`
+- `~/Library/HTTPStorages/ey.Bettery`
+
+If you allowed Bettery to switch the energy mode without a password, remove that permission in Terminal:
 
 ```sh
 sudo rm /etc/sudoers.d/bettery
