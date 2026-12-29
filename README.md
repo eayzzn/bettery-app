@@ -33,7 +33,7 @@ After that, Bettery finds updates on its own if you allow it. Every update is si
 
 ## Privacy
 
-Everything Bettery measures stays on your Mac. The only thing it loads from the internet are updates.
+Everything Bettery measures stays on your Mac. The only thing it loads from the internet are updates. A bug report leaves your Mac only when you send it yourself.
 
 ## Uninstall
 
@@ -51,6 +51,7 @@ To delete your settings and your history as well, open Finder, choose Go → Go 
 - `~/Library/Preferences/ey.Bettery.plist`
 - `~/Library/Caches/ey.Bettery`
 - `~/Library/HTTPStorages/ey.Bettery`
+- `~/Library/Logs/Bettery`
 
 If you allowed Bettery to switch the energy mode without a password, remove that permission in Terminal:
 
@@ -60,7 +61,9 @@ sudo rm /etc/sudoers.d/bettery
 
 ## Questions and bugs
 
-Please open an [issue](https://github.com/eayzzn/bettery-app/issues). Tell me your macOS version, your Mac and what happened.
+Open Bettery's settings and choose **Report a Bug**. Describe what happened, and Bettery opens an issue on GitHub that is already filled in with details about your Mac and the app log. You see everything first and submit it yourself. Without a GitHub account you can save the report as a file.
+
+You can also open an [issue](https://github.com/eayzzn/bettery-app/issues) by hand. Tell me your macOS version, your Mac and what happened.
 
 ---
 
