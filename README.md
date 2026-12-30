@@ -2,7 +2,7 @@
 
 Your battery, in your Mac's menu bar. Free, no account, no App Store.
 
-**[Download the latest version](https://github.com/eayzzn/bettery-app/releases/latest)** · macOS 26 or later · [Website](https://www.eayzzn.com/bettery/)
+**[Download the latest version](https://github.com/eayzzn/bettery-app/releases/latest)** · macOS 26 or later · [Website](https://bettery.app)
 
 <p>
   <img src="images/popup.png" width="280" alt="The Bettery popup: 64%, charging, full in 0:19 h. Below it the energy mode and six tiles with charging power, power draw, health, cycles, temperature and charge limit.">
