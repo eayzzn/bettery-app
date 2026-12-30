@@ -33,7 +33,7 @@ After that, Bettery finds updates on its own if you allow it. Every update is si
 
 ## Privacy
 
-Everything Bettery measures stays on your Mac. The only thing it loads from the internet are updates. A bug report leaves your Mac only when you send it yourself. The [privacy policy](https://www.eayzzn.com/datenschutz.html) (in German) says what happens to it.
+Everything Bettery measures stays on your Mac. The only thing it loads from the internet are updates. Feedback leaves your Mac only when you send it yourself. The [privacy policy](https://www.eayzzn.com/datenschutz.html) (in German) says what happens to it.
 
 ## Uninstall
 
@@ -61,7 +61,7 @@ sudo rm /etc/sudoers.d/bettery
 
 ## Questions and bugs
 
-Open Bettery's settings and choose **Report a Bug**. Describe what happened and click **Send**. The report goes straight to me and is not public. It includes details about your Mac and, if you leave it on, the app log. You can look at the whole report first. If you want a reply, include a contact in the description. You can also save the report as a file.
+Open Bettery's settings and choose **Feedback**. Pick what it is about: a bug, an idea or something else. Describe it and click **Send**. The report goes straight to me and is not public. It includes details about your Mac and, if its switch is on, the app log. You can look at the whole report first. If you want a reply, include a contact in the description. You can also save the report as a file.
 
 You can also open an [issue](https://github.com/eayzzn/bettery-app/issues) by hand. Issues are public. Tell me your macOS version, your Mac and what happened.
 
